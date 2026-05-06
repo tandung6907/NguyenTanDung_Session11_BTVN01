@@ -1,8 +1,7 @@
-CREATE DATABASE RikkeiClinicDB;
-USE RikkeiClinicDB;
+CREATE DATABASE homework_ss11;
+USE homework_ss11;
 
 -- PHẦN 1: KHỞI TẠO CẤU TRÚC BẢNG 
-
 -- 1. Bảng Bệnh nhân (Patients)
 CREATE TABLE Patients (
     patient_id INT PRIMARY KEY,
